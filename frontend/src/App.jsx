@@ -142,7 +142,7 @@ export default function App() {
       <nav className="nav">
         <div className="nav__logo" onClick={() => scrollTo("about")}>
           <span className="nav__logo-mark">AM</span>
-          <span className="nav__logo-name">Alex Morgan</span>
+          <span className="nav__logo-name">Aryan Tomar</span>
         </div>
 
         <ul className={`nav__links ${menuOpen ? "nav__links--open" : ""}`}>
@@ -181,7 +181,7 @@ export default function App() {
 
           <h1 className="hero__title">
             <span className="hero__title-hi">Hi, I'm</span>
-            <span className="hero__title-name">Alex Morgan</span>
+            <span className="hero__title-name">Aryan Tomar</span>
             <span className="hero__title-role">
               Full-Stack Developer
               <em> & Designer</em>
@@ -434,7 +434,7 @@ export default function App() {
 
       {/* ── FOOTER ───────────────────────────── */}
       <footer className="footer">
-        <span>© 2024 Alex Morgan — All rights reserved.</span>
+        <span>© 2024 Aryan Tomar — All rights reserved.</span>
         <span className="footer__heart">Built with <span>♥</span></span>
       </footer>
     </div>
